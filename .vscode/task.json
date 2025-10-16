@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build abc",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "abc.cpp",
+                "-o",
+                "abc.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

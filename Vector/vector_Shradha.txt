@@ -1,0 +1,20 @@
+Vector : Array like DSA (it also have index or indices) 
+Vector is dynamic in nature (size)
+
+Vector Syntax
+=================
+
+vector<int> vec;    //vector<type_Of_the_Vector> vector_name
+vector<int> vec = {1, 2, 3};
+vector<int> vec(3, 0);
+
+
+Vector Functions
+=====================
+=> size : it's return size of vector
+=> push_back : adding (pushing) new element in vector on back
+=> pop_back : removing element from back(end) 
+=> front : showing (return) front index value (element)
+=> back : showing (return) back index value (element)
+=> at : accessing the value at particular index
+
